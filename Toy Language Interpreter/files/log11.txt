@@ -1,0 +1,6008 @@
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( x->Int ) | ( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x->Int )
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Ref (Int ) ) | ( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Ref (Int ) )
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( x=5 | ( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+x=5
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->0
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( new( b, 15 ) | ( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+new( b, 15 )
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (0,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) ) | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+fork( ( writeHeap( b, 20 ) | ( x=99 | ( print( x ) | print( readHeap( b ) ) ) ) ) )
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+writeHeap( b, 20 )
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->15
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( x )
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( x=99 | ( print( x ) | print( readHeap( b ) ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( readHeap( b ) )
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+x=99
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+( print( x ) | print( readHeap( b ) ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( x )
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+print( readHeap( b ) )
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+x->5
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 2
+ExeStack_2
+
+SymTable_2
+x->99
+b->RefValue (1,Int )
+
+Out: 
+5
+20
+99
+20
+
+FileTable:
+
+Heap:
+1->20
+--------------------------------------------------------------------------------------------------------------------------------------------

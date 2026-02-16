@@ -1,0 +1,1162 @@
+Program State ID: 1
+ExeStack_1
+( ( a->Int ) | ( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a->Int )
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a->Int )
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Int )
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Int )
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c->Int )
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c->Int )
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+a=1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+a=1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+b=2
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+b=2
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+c=5
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+c=5
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 ))
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 ))
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+if (a*10==b*c) then (( print( a ) | print( b ) )) else (if (a*10==10) then (( print( 10 ) | print( 200 ) )) else (print( 300 ) ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+if (a*10==b*c) then (( print( a ) | print( b ) )) else (if (a*10==10) then (( print( 10 ) | print( 200 ) )) else (print( 300 ) ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( a ) | print( b ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( a ) | print( b ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( a )
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( a )
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+300
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( a->Int ) | ( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a->Int )
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a->Int )
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( b->Int ) | ( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Int )
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b->Int )
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( ( c->Int ) | ( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c->Int )
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c->Int )
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( a=1 | ( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+a=1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+a=1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->0
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( b=2 | ( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+b=2
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+b=2
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->0
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( c=5 | ( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+c=5
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+c=5
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->0
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 )) | print( 300 ) )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 ))
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+switch(a*10) (case a*10:( print( a ) | print( b ) )) (case 10:( print( 10 ) | print( 200 ) )) (default: print( 300 ))
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+if (a*10==b*c) then (( print( a ) | print( b ) )) else (if (a*10==10) then (( print( 10 ) | print( 200 ) )) else (print( 300 ) ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+if (a*10==b*c) then (( print( a ) | print( b ) )) else (if (a*10==10) then (( print( 10 ) | print( 200 ) )) else (print( 300 ) ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( a ) | print( b ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+( print( a ) | print( b ) )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( a )
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( a )
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( b )
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+print( 300 )
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
+Program State ID: 1
+ExeStack_1
+
+SymTable_1
+a->1
+b->2
+c->5
+
+Out: 
+1
+2
+300
+
+FileTable:
+
+Heap:
+--------------------------------------------------------------------------------------------------------------------------------------------
