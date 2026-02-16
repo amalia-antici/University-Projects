@@ -1,0 +1,6 @@
+4,Pug,Mojo,4,https://image.petmd.com/files/inline-images/pug-4.jpg?VersionId=gXnRJlkE4yObYKQD9B4p8ds7SsMufncV
+5,Beagle,Baby,0,https://www.akc.org/wp-content/uploads/2021/01/Beagle-puppy-standing-in-the-grass-1-500x486.jpeg
+6,Labrador,Mia,1,https://images.wagwalkingweb.com/media/daily_wag/blog_articles/hero/1670938235.1927571/fun-facts-about-labrador-retrievers.jpg
+7,Bichon,Lola,10,https://www.zooplus.ro/ghid/wp-content/uploads/2023/02/Bichon-maltez.webp
+8,Beagle,Little,7,https://cdn.pixabay.com/photo/2020/07/06/03/57/beagle-5375285_1280.jpg
+9,Foxy,Pucky,3,https://www.megapet.ro/continut/upload/articole/fox-terrier-megapet.jpg
